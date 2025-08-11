@@ -1,0 +1,140 @@
+:root {
+  --bg: #f6f8fb;
+  --card: #ffffff;
+  --accent: #0b84ff;
+  --muted: #6b7280;
+  --radius: 12px;
+}
+
+/* General reset and base font */
+* {
+  box-sizing: border-box;
+  font-family: Inter, system-ui, Segoe UI, Roboto, "Helvetica Neue", Arial;
+}
+
+body {
+  background: var(--bg);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+/* Main card container */
+.card {
+  background: var(--card);
+  width: 100%;
+  max-width: 520px;
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: 0 6px 24px rgba(10, 14, 20, 0.06);
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+
+/* Labels & inputs */
+label {
+  display: block;
+  margin-top: 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+input[type="number"],
+input[type="text"] {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #e6e9ef;
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+/* Tip buttons container */
+.btn-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+  align-items: center;
+}
+
+/* Tip button style */
+.tip-btn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #e6e9ef;
+  background: #fafbff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.tip-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+/* Custom tip input */
+.custom-tip {
+  width: 110px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #e6e9ef;
+}
+
+/* Result display box */
+.result {
+  margin-top: 18px;
+  padding: 14px;
+  border-radius: 10px;
+  background: #f3f7ff;
+  border: 1px solid #e7efff;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.big {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Error message */
+.error {
+  color: #b00020;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+/* Footer note */
+footer {
+  margin-top: 14px;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: right;
+}
+
+/* Mobile adjustments */
+@media (max-width: 440px) {
+  .btn-row {
+    gap: 6px;
+  }
+  .custom-tip {
+    width: 100%;
+  }
+}
